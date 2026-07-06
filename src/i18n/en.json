@@ -1,0 +1,93 @@
+{
+    "nav": {
+        "home": "Home",
+        "projects": "Projects",
+        "experience": "Experience",
+        "contact": "Contact"
+    },
+    "header": {
+        "title": "Portfolio",
+        "subtitle": "Software Engineer"
+    },
+    "home": {
+        "available": "Available for new opportunities",
+        "title_part1": "Building digital experiences with ",
+        "title_part2": "precision and passion.",
+        "description": "I'm a software engineer specializing in building exceptional digital experiences. Currently, I'm focused on discovering and building cutting-edge web applications.",
+        "view_work": "View My Work",
+        "get_in_touch": "Get in Touch"
+    },
+    "projects": {
+        "title": "Projects",
+        "subtitle": "A selection of my recent work. These projects demonstrate my expertise in software development.",
+        "items": {
+            "ecommerce": {
+                "title": "E-commerce Platform",
+                "description": "A full-stack e-commerce platform built with modern technologies. Features include user authentication, product management, shopping cart, and Stripe integration for payments."
+            },
+            "task_manager": {
+                "title": "Task Management App",
+                "description": "A real-time task management application with drag-and-drop capabilities, team collaboration features, and detailed analytics dashboards."
+            },
+            "ai_content": {
+                "title": "AI Content Generator",
+                "description": "An AI-powered application that generates high-quality marketing copy, blog posts, and social media content using advanced language models."
+            },
+            "portfolio": {
+                "title": "Portfolio Website",
+                "description": "A sleek, dark theme portfolio website designed to showcase projects and professional experience with high-end aesthetic components."
+            }
+        }
+    },
+    "experience": {
+        "title": "Professional Experience",
+        "subtitle": "My career journey and the impact I've made along the way.",
+        "roles": {
+            "senior": {
+                "role": "Senior Software Engineer",
+                "company": "Tech Solutions Inc.",
+                "duration": "2022 - Present",
+                "description": "Leading the development of scalable web applications and mentoring junior developers.",
+                "points": [
+                    "Architected and implemented a microservices-based backend reducing latency by 40%.",
+                    "Spearheaded the migration from legacy frameworks to modern stacks enhancing performance.",
+                    "Established CI/CD pipelines reducing deployment time from hours to minutes."
+                ]
+            },
+            "engineer": {
+                "role": "Software Engineer",
+                "company": "Digital Innovations",
+                "duration": "2019 - 2022",
+                "description": "Developed and maintained various client-facing applications using modern libraries.",
+                "points": [
+                    "Built a real-time collaborative dashboard used by over 10,000 daily active users.",
+                    "Optimized database queries resulting in a 50% reduction in server costs.",
+                    "Integrated third-party APIs for payment processing and automated email marketing."
+                ]
+            },
+            "intern": {
+                "role": "Frontend Developer Intern",
+                "company": "Creative Agency",
+                "duration": "2018 - 2019",
+                "description": "Assisted in building responsive and accessible user interfaces for diverse clientele.",
+                "points": [
+                    "Converted designs into pixel-perfect templates.",
+                    "Implemented interactive animations and transitions.",
+                    "Ensured cross-browser compatibility and web accessibility standards."
+                ]
+            }
+        }
+    },
+    "contact": {
+        "title": "Let's build something together.",
+        "subtitle": "I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+        "email_label": "Email",
+        "location_label": "Location",
+        "location_value": "Worldwide (Remote)",
+        "profile_placeholder": "Profile Picture Placeholder"
+    },
+    "footer": {
+        "built_with": "Built with",
+        "and": "and"
+    }
+}

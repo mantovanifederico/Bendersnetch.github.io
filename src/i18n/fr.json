@@ -1,0 +1,93 @@
+{
+    "nav": {
+        "home": "Accueil",
+        "projects": "Projets",
+        "experience": "Expérience",
+        "contact": "Contact"
+    },
+    "header": {
+        "title": "Portfolio",
+        "subtitle": "Ingénieur Logiciel"
+    },
+    "home": {
+        "available": "Disponible pour de nouvelles opportunités",
+        "title_part1": "Créer des expériences numériques avec ",
+        "title_part2": "précision et passion.",
+        "description": "Je suis un ingénieur logiciel spécialisé dans la création d'expériences numériques exceptionnelles. Actuellement, je me concentre sur la découverte et la création d'applications web de pointe.",
+        "view_work": "Voir Mon Travail",
+        "get_in_touch": "Me Contacter"
+    },
+    "projects": {
+        "title": "Projets",
+        "subtitle": "Une sélection de mes travaux récents. Ces projets démontrent mon expertise en développement logiciel.",
+        "items": {
+            "ecommerce": {
+                "title": "Plateforme E-commerce",
+                "description": "Une plateforme e-commerce full-stack construite avec des technologies modernes. Les fonctionnalités incluent l'authentification des utilisateurs, la gestion des produits, le panier d'achat et l'intégration de Stripe pour les paiements."
+            },
+            "task_manager": {
+                "title": "Application de Gestion des Tâches",
+                "description": "Une application de gestion des tâches en temps réel avec des capacités de glisser-déposer, des fonctionnalités de collaboration en équipe et des tableaux de bord analytiques détaillés."
+            },
+            "ai_content": {
+                "title": "Générateur de Contenu IA",
+                "description": "Une application propulsée par l'IA qui génère des textes marketing, des articles de blog et du contenu pour les réseaux sociaux de haute qualité en utilisant des modèles de langage avancés."
+            },
+            "portfolio": {
+                "title": "Site Web Portfolio",
+                "description": "Un site web portfolio élégant à thème sombre conçu pour présenter des projets et une expérience professionnelle avec des composants esthétiques haut de gamme."
+            }
+        }
+    },
+    "experience": {
+        "title": "Expérience Professionnelle",
+        "subtitle": "Mon parcours professionnel et l'impact que j'ai eu tout au long de mon chemin.",
+        "roles": {
+            "senior": {
+                "role": "Ingénieur Logiciel Senior",
+                "company": "Tech Solutions Inc.",
+                "duration": "2022 - Présent",
+                "description": "Direction du développement d'applications web évolutives et mentorat de développeurs juniors.",
+                "points": [
+                    "Architecture et implémentation d'un backend basé sur des microservices réduisant la latence de 40%.",
+                    "Direction de la migration de frameworks obsolètes vers des stacks modernes améliorant les performances.",
+                    "Établissement de pipelines CI/CD réduisant le temps de déploiement de plusieurs heures à quelques minutes."
+                ]
+            },
+            "engineer": {
+                "role": "Ingénieur Logiciel",
+                "company": "Digital Innovations",
+                "duration": "2019 - 2022",
+                "description": "Développement et maintenance de diverses applications orientées client utilisant des bibliothèques modernes.",
+                "points": [
+                    "Création d'un tableau de bord collaboratif en temps réel utilisé par plus de 10 000 utilisateurs actifs quotidiens.",
+                    "Optimisation des requêtes de base de données entraînant une réduction de 50% des coûts de serveur.",
+                    "Intégration d'API tierces pour le traitement des paiements et le marketing par e-mail automatisé."
+                ]
+            },
+            "intern": {
+                "role": "Stagiaire Développeur Frontend",
+                "company": "Creative Agency",
+                "duration": "2018 - 2019",
+                "description": "Assistance dans la création d'interfaces utilisateur réactives et accessibles pour une clientèle diversifiée.",
+                "points": [
+                    "Conversion de designs en modèles parfaits au pixel près.",
+                    "Implémentation d'animations et de transitions interactives.",
+                    "Garantie de la compatibilité multi-navigateurs et des normes d'accessibilité web."
+                ]
+            }
+        }
+    },
+    "contact": {
+        "title": "Construisons quelque chose ensemble.",
+        "subtitle": "Je suis actuellement à la recherche de nouvelles opportunités. Que vous ayez une question ou que vous vouliez simplement dire bonjour, je ferai de mon mieux pour vous répondre !",
+        "email_label": "Email",
+        "location_label": "Emplacement",
+        "location_value": "Dans le monde entier (À distance)",
+        "profile_placeholder": "Espace Réservé pour la Photo de Profil"
+    },
+    "footer": {
+        "built_with": "Construit avec",
+        "and": "et"
+    }
+}
